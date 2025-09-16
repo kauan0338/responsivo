@@ -1,0 +1,48 @@
+#container{
+width: 786px;
+height: auto;
+margin:0 auto;
+}
+.card{
+width: 100%;
+height: auto;
+display: flex;
+justify-content: space-between;
+border: #e0e0e0 1px solid;
+margin-bottom: 16px;
+}
+.img-card{
+ width: 200px;
+ height: 200px; 
+background-color: chocolate;
+}
+.text-card{
+width: 550px;
+}
+.img-card img{
+ width: 100%;
+
+}
+@media screen and (max-width: 786px) {
+
+    #container{
+        width: 100%;
+    }
+    
+    .card{
+        flex-direction: column;
+        width: 100%;
+    }
+.img-card{
+    width: 100%;
+    
+}
+.text-card{
+    
+  width: 100%;  
+
+    
+    
+    }
+
+}  
